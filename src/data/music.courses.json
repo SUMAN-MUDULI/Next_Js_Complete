@@ -1,0 +1,154 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Guitar Fundamentals",
+      "slug": "guitar-fundamentals",
+      "description": "Learn the basics of playing guitar with our comprehensive beginner's course.",
+      "price": 99.99,
+      "instructor": "John Doe",
+      "isFeatured": true,
+      "image": "/courses/guitar.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Web Development Bootcamp",
+      "slug": "web-dev-bootcamp",
+      "description": "Master HTML, CSS, and JavaScript from scratch.",
+      "price": 149.99,
+      "instructor": "Sarah Lee",
+      "isFeatured": true,
+      "image": "/courses/webdev.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Advanced JavaScript",
+      "slug": "advanced-js",
+      "description": "Deep dive into ES6+, async programming, and advanced JS concepts.",
+      "price": 129.0,
+      "instructor": "Mike Ross",
+      "isFeatured": false,
+      "image": "/courses/javascript.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Python for Beginners",
+      "slug": "python-beginners",
+      "description": "Start your Python journey with easy-to-follow lessons.",
+      "price": 89.99,
+      "instructor": "Emma Watson",
+      "isFeatured": true,
+      "image": "/courses/python.jpg"
+    },
+    {
+      "id": 5,
+      "title": "React Masterclass",
+      "slug": "react-masterclass",
+      "description": "Become a React pro with hands-on projects.",
+      "price": 159.0,
+      "instructor": "Michael Chen",
+      "isFeatured": true,
+      "image": "/courses/react.jpg"
+    },
+    {
+      "id": 6,
+      "title": "UI/UX Design Essentials",
+      "slug": "uiux-essentials",
+      "description": "Learn modern UI/UX design principles and tools.",
+      "price": 119.99,
+      "instructor": "Lisa Brown",
+      "isFeatured": false,
+      "image": "/courses/uiux.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Digital Marketing 101",
+      "slug": "digital-marketing-101",
+      "description": "Understand SEO, ads, and social media strategies.",
+      "price": 79.99,
+      "instructor": "David Park",
+      "isFeatured": true,
+      "image": "/courses/marketing.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Photography Basics",
+      "slug": "photography-basics",
+      "description": "Learn camera settings, lighting, and composition.",
+      "price": 59.99,
+      "instructor": "Maria Gomez",
+      "isFeatured": false,
+      "image": "/courses/photography.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Video Editing with Premiere Pro",
+      "slug": "premiere-pro-editing",
+      "description": "Edit professional videos using Adobe Premiere Pro.",
+      "price": 129.99,
+      "instructor": "Chris Evans",
+      "isFeatured": true,
+      "image": "/courses/video-edit.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Fitness & Body Transformation",
+      "slug": "fitness-transformation",
+      "description": "Workout plans and diet tips for all fitness levels.",
+      "price": 49.99,
+      "instructor": "Alex Strong",
+      "isFeatured": false,
+      "image": "/courses/fitness.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Cooking for Beginners",
+      "slug": "cooking-beginners",
+      "description": "Learn to cook delicious meals with simple techniques.",
+      "price": 39.99,
+      "instructor": "Chef Anita",
+      "isFeatured": true,
+      "image": "/courses/cooking.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Mobile App Development",
+      "slug": "app-dev",
+      "description": "Build Android & iOS apps with Flutter.",
+      "price": 199.99,
+      "instructor": "Raj Sharma",
+      "isFeatured": false,
+      "image": "/courses/flutter.jpg"
+    },
+    {
+      "id": 13,
+      "title": "Data Science with Python",
+      "slug": "data-science-python",
+      "description": "Learn NumPy, Pandas, Matplotlib, and ML basics.",
+      "price": 179.99,
+      "instructor": "Dr. Rebecca Hill",
+      "isFeatured": true,
+      "image": "/courses/datascience.jpg"
+    },
+    {
+      "id": 14,
+      "title": "3D Animation Fundamentals",
+      "slug": "3d-animation",
+      "description": "Learn 3D modeling and animation with Blender.",
+      "price": 149.99,
+      "instructor": "Henry Ford",
+      "isFeatured": false,
+      "image": "/courses/3d.jpg"
+    },
+    {
+      "id": 15,
+      "title": "Cybersecurity Basics",
+      "slug": "cybersecurity-basics",
+      "description": "Learn ethical hacking and online safety fundamentals.",
+      "price": 109.99,
+      "instructor": "Nina Patel",
+      "isFeatured": true,
+      "image": "/courses/cyber.jpg"
+    }
+  ]
+}
